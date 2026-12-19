@@ -1,0 +1,21 @@
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111C2E"
+textColor = "#F8FAFC"
+font = "sans serif"
+
+[server]
+# Limit uploads for individual rock/coal images (keeps cloud deployments lightweight)
+maxUploadSize = 25
+enableXsrfProtection = true
+enableCORS = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = true
+toolbarMode = "minimal"
+

@@ -1,0 +1,61 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Local dataset directories (never commit the 19 GB DeepRock-SR dataset)
+CoalPermAI_Data/
+DeepRock-SR/
+data/
+datasets/
+*.tif
+*.tiff
+*.raw
+*.vol
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Temporary processed images and thumbnails
+processed/
+thumbnails/
+tmp/
+temp/
+
+# Generated large CSV files & local reports
+manifest.csv
+features.csv
+permeability_labels.csv
+reports/*.json
+reports/*.csv
+reports/*.html
+!reports/.gitkeep
+
+# Local model artifacts (only commit small validated models intentionally)
+models/*.joblib
+models/*.pkl
+models/*.json
+!models/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
